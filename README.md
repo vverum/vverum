@@ -10,6 +10,10 @@ Beyond game development, I also work with C++, embedded systems, microcontroller
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Embedded](https://img.shields.io/badge/Embedded-MCU-green?style=for-the-badge)
 
+## Website
+
+[www.davvidsobala.com](https://www.davvidsobala.com)
+
 ## Projects
 
 ### Unity Tools
@@ -25,6 +29,7 @@ Beyond game development, I also work with C++, embedded systems, microcontroller
 | Project | Description |
 |---|---|
 | [Oddor-Shifter-linux-Fix](https://github.com/vverum/Oddor-Shifter-linux-Fix) | Linux fix for the Oddor Shifter |
+| [TokenBurnTrack](https://github.com/VegueMotion/TokenBurnTrack) | Local desktop app that tracks the token usage and cost of AI coding agents |
 
 
 ### Embedded Systems
