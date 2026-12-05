@@ -29,7 +29,7 @@ Beyond game development, I also work with C++, embedded systems, microcontroller
 | Project | Description |
 |---|---|
 | [Oddor-Shifter-linux-Fix](https://github.com/vverum/Oddor-Shifter-linux-Fix) | Linux fix for the Oddor Shifter |
-| [TokenBurnTrack](https://github.com/VegueMotion/TokenBurnTrack) | Local desktop app that tracks the token usage and cost of AI coding agents |
+| [TokenBurnTrack](https://github.com/VagueMotion/TokenBurnTrack) | Local desktop app that tracks the token usage and cost of AI coding agents |
 
 
 ### Embedded Systems
